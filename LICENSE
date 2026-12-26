@@ -57,13 +57,25 @@ proprietary core engine and hosted services as follows:
    proprietary domain packs developed in `jaerieu/Gyeol`, or (c) trademarks,
    service marks, and official hosted endpoints (`gyeol.link`, `api.gyeol.link`).
 
+5. CLEAN-ROOM EVALUATION BENCHMARK (`benchmarks/gyeol-bench/`): Apache License, Version 2.0
+   The files aggregated under `benchmarks/gyeol-bench/` are a verbatim snapshot
+   of `jaerieu/gyeol-bench` `main` (commit `0b265935fb3129d56ba2534f959e660742ce8794`).
+   They contain zero lines of private `jaerieu/Gyeol` core engine code and are
+   independently governed by the Apache License, Version 2.0
+   (`SPDX-License-Identifier: Apache-2.0`; full text preserved in
+   `benchmarks/gyeol-bench/LICENSE` and reproduced below). This aggregation
+   does not alter the license terms of `client/` (Section 1), private core
+   assets (Section 2), the frozen academic archive (Section 3), or the
+   non-retroactive historical `v0.8.5` (`e063668`) `AGPL-3.0-or-later` snapshot
+   (Section 4).
+
 ================================================================================
                                  Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
 
    TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
-   (Applicable exclusively to the `client/` directory of this repository)
+   (Applicable exclusively to the `client/` and `benchmarks/gyeol-bench/` directories)
 
    1. Definitions.
 

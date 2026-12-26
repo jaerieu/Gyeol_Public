@@ -84,9 +84,12 @@
 | 경로 | 라이선스 | 용도 |
 | --- | --- | --- |
 | `client/` | `Apache-2.0` | `api.gyeol.link`용 무의존 HTTP API 클라이언트 골격 및 독립 오프라인 `Ed25519` 영수증 서명 검증기(`Node.js 22.18+` 및 Web Crypto `SubtleCrypto`) |
-| `README.md` · `README.ko.md` | All Rights Reserved | 프로젝트 철학·선언 원문·RC4 공개 검증 요약 및 상용 API 전환 안내 |
-| `LICENSE` | 분리 라이선스 | `client/` 대상 `Apache-2.0` 전문과 비공개 코어·호스팅 서비스 대상 상용 독점 권리 유보 조항 |
+| `benchmarks/gyeol-bench/` | `Apache-2.0` | 단일 Zenodo DOI 아카이빙을 위해 무변경 편입한 `jaerieu/gyeol-bench` `main` (`0b265935fb3129d56ba2534f959e660742ce8794`, 비공개 코어 0줄) 클린룸 스냅샷 |
 | `benchmarks/apart-epistemics-2026/` | 학술 동결 아카이브 | 사전등록 해시로 동결된 과거 학술 재현 파일 정확히 `18`건과 `.sha256` 매니페스트 `2`건(`prereg-e13.sha256` `7`건 + `prereg-e5-e6.sha256` `11`건) 원본 보존 |
+| `README.md` · `README.ko.md` | All Rights Reserved | 프로젝트 철학·선언 원문·RC4 공개 검증 요약 및 상용 API 전환 안내 |
+| `LICENSE` · `PROVENANCE.json` · `CITATION.cff` · `.zenodo.json` | 분리 라이선스 | 경로별 라이선스 경계(과거 `v0.8.5` `e063668` 태그 `AGPL-3.0-or-later` 비소급 고지 포함), 출처 매니페스트 및 단일 DOI 인용 메타데이터 |
+
+*참고:* 미병합 `gyeol-bench` PR #1 (`feat/path1-arm3-p0-p2` @ `f185df6d`)은 본 릴리스에 소급 병합하지 않았습니다. 독립 감사 패치(`balanced-units.patch`, `retain-precision.patch`)와 `N=96` 기권-교정 분리 반례는 `jaerieu/open-research-release`(`gyeol-web/`)에서 별도 배포합니다.
 
 ### 빠른 검증 명령
 
@@ -102,6 +105,14 @@ node client/test/selftest.mjs
 cd benchmarks/apart-epistemics-2026
 sha256sum -c prereg-e13.sha256
 sha256sum -c prereg-e5-e6.sha256
+```
+
+클린룸 `gyeol-bench` 스냅샷 검증(비공개 코어 0줄):
+
+```bash
+cd benchmarks/gyeol-bench
+python3 scripts/check_zero_core.py
+python3 -m unittest discover -s tests
 ```
 
 ---

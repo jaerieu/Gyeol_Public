@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "release_tag": "v1.0.0",
+  "release_date": "2026-12-26",
+  "canonical_repository": "https://github.com/jaerieu/Gyeol_Public",
+  "canonical_zenodo_policy": "Single unified Zenodo Concept DOI for Gyeol_Public + Gyeol-Bench; jaerieu/gyeol-bench Zenodo webhook disabled to prevent duplicate DOIs.",
+  "components": {
+    "client": {
+      "path": "client/",
+      "source_repo": "https://github.com/jaerieu/Gyeol_Public",
+      "base_commit": "ca6c8943fac9410443ae3b79d1ebc8ee74b6c8eb",
+      "license": "Apache-2.0",
+      "private_core_lines": 0
+    },
+    "apart_epistemics_2026_frozen": {
+      "path": "benchmarks/apart-epistemics-2026/",
+      "source_repo": "https://github.com/jaerieu/Gyeol_Public",
+      "base_commit": "ca6c8943fac9410443ae3b79d1ebc8ee74b6c8eb",
+      "manifests": [
+        "prereg-e13.sha256",
+        "prereg-e5-e6.sha256"
+      ],
+      "frozen_file_count": 18,
+      "license": "Frozen historical academic reproducibility archive (see LICENSE Section 3)",
+      "modified": false
+    },
+    "gyeol_bench_main": {
+      "path": "benchmarks/gyeol-bench/",
+      "source_repo": "https://github.com/jaerieu/gyeol-bench",
+      "commit": "0b265935fb3129d56ba2534f959e660742ce8794",
+      "license": "Apache-2.0",
+      "private_core_lines": 0,
+      "note": "Clean-room snapshot copied verbatim without git history; standalone Inspect AI repository remains at jaerieu/gyeol-bench."
+    },
+    "historical_v085_tag": {
+      "git_tag": "v0.8.5",
+      "commit": "e0636689a42401d648ce9c3b37dd0d7e9da7fe26",
+      "license": "AGPL-3.0-or-later",
+      "note": "Preserved untouched as a historical Git tag with non-retroactive notice (LICENSE Section 4). Not extended to post-e063668 private core or Apache-2.0 components."
+    }
+  },
+  "excluded_from_this_release": [
+    "Private repository jaerieu/Gyeol (all post-e063668 core modifications, git history, raw transcripts, operational daemons)",
+    "Unmerged gyeol-bench PR #1 (feat/path1-arm3-p0-p2 @ f185df6d5c7066118f03253baf7da8cccb42eeae) — tracked separately and not retroactively mixed into main",
+    "Audit patch files (balanced-units.patch, retain-precision.patch) — published separately in jaerieu/open-research-release under gyeol-web/"
+  ]
+}

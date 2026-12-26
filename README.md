@@ -84,9 +84,12 @@ This public repository (`jaerieu/Gyeol_Public`) intentionally contains **zero li
 | Path | License | Purpose |
 | --- | --- | --- |
 | `client/` | `Apache-2.0` | Zero-dependency HTTP API client skeleton for `api.gyeol.link` and standalone offline `Ed25519` receipt verifier (`Node.js 22.18+` and Web Crypto `SubtleCrypto`) |
-| `README.md` · `README.ko.md` | All Rights Reserved | High-level project overview, philosophy declaration, RC4 public summary, and API transition notice |
-| `LICENSE` | Dual separation | Full `Apache-2.0` terms for `client/` and proprietary commercial rights reservation for private core and hosted services |
+| `benchmarks/gyeol-bench/` | `Apache-2.0` | Clean-room snapshot of `jaerieu/gyeol-bench` `main` (`0b265935fb3129d56ba2534f959e660742ce8794`, 0 private core lines) bundled for single-DOI archival |
 | `benchmarks/apart-epistemics-2026/` | Historical archive | Exactly `18` cryptographically frozen academic reproducibility files plus `2` `.sha256` manifests (`prereg-e13.sha256` `7` files + `prereg-e5-e6.sha256` `11` files), preserved byte-for-byte |
+| `README.md` · `README.ko.md` | All Rights Reserved | High-level project overview, philosophy declaration, RC4 public summary, and API transition notice |
+| `LICENSE` · `PROVENANCE.json` · `CITATION.cff` · `.zenodo.json` | Dual separation | Explicit per-directory license boundaries, provenance map (including non-retroactive historical `v0.8.5` `e063668` `AGPL-3.0-or-later` notice), and single-DOI citation metadata |
+
+*Note:* Unmerged `gyeol-bench` PR #1 (`feat/path1-arm3-p0-p2` @ `f185df6d`) is tracked separately and is not merged into this release. Independent audit patches (`balanced-units.patch`, `retain-precision.patch`) and the `N=96` abstention-vs-correction counterexample are published separately in `jaerieu/open-research-release` (`gyeol-web/`).
 
 ### Quick Verification
 
@@ -102,6 +105,14 @@ Verify the 18 frozen historical benchmark archive files:
 cd benchmarks/apart-epistemics-2026
 sha256sum -c prereg-e13.sha256
 sha256sum -c prereg-e5-e6.sha256
+```
+
+Verify the clean-room `gyeol-bench` snapshot (`0` private core lines):
+
+```bash
+cd benchmarks/gyeol-bench
+python3 scripts/check_zero_core.py
+python3 -m unittest discover -s tests
 ```
 
 ---

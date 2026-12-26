@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite this consolidated Gyeol Public Release & Gyeol-Bench archive. See LICENSE and PROVENANCE.json for per-directory license boundaries."
+title: "Gyeol Public Release & Gyeol-Bench: Offline Ed25519 Client, Frozen Apart Epistemics Archive, and Clean-Room Premise-Retraction Benchmark"
+type: software
+authors:
+  - family-names: Rieu
+    given-names: Jaehoon
+    orcid: "https://orcid.org/0009-0004-2111-918X"
+version: "1.0.0"
+date-released: "2026-12-26"
+repository-code: "https://github.com/jaerieu/Gyeol_Public"
+url: "https://gyeol.link/"
+abstract: "Consolidated public archival release containing the Apache-2.0 @gyeol/api-client SDK and offline Ed25519 verifier, the 18-file frozen Apart Epistemics 2026 benchmark archive, and the clean-room Apache-2.0 gyeol-bench main snapshot (0b265935). Historical tag v0.8.5 (e063668) retains its non-retroactive AGPL-3.0-or-later notice. Zero private core engine lines."

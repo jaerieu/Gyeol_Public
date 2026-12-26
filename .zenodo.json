@@ -1,0 +1,50 @@
+{
+  "title": "Gyeol Public Release & Gyeol-Bench (v1.0.0): Offline Ed25519 Client, Frozen Apart Epistemics Archive, and Clean-Room Premise-Retraction Benchmark",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "other-open",
+  "publication_date": "2026-12-26",
+  "creators": [
+    {
+      "name": "Rieu, Jaehoon",
+      "orcid": "0009-0004-2111-918X"
+    }
+  ],
+  "description": "<p>Unified public archival release consolidating <strong>Gyeol_Public</strong> (offline Ed25519 receipt verifier client and frozen 18-file Apart Epistemics 2026 benchmark archive) and the clean-room <strong>gyeol-bench</strong> <code>main</code> snapshot (<code>0b265935fb3129d56ba2534f959e660742ce8794</code>) under a single Zenodo Concept DOI.</p><p><strong>Strict Per-Directory License Boundaries:</strong></p><ul><li><code>client/</code>: <strong>Apache-2.0</strong> (zero-dependency HTTP client skeleton and offline Ed25519 verifier).</li><li><code>benchmarks/gyeol-bench/</code>: <strong>Apache-2.0</strong> (clean-room premise-retraction and SI unit/scale benchmark, 0 lines of private core engine).</li><li><code>benchmarks/apart-epistemics-2026/</code>: 18 cryptographically frozen historical academic reproducibility files + 2 SHA-256 manifests (<code>prereg-e13.sha256</code>, <code>prereg-e5-e6.sha256</code>), preserved byte-for-byte.</li><li>Historical Git tag <code>v0.8.5</code> (commit <code>e0636689a42401d648ce9c3b37dd0d7e9da7fe26</code>): preserved with non-retroactive <strong>AGPL-3.0-or-later</strong> notice (see <code>LICENSE</code> Section 4).</li><li>Private proprietary core repository <code>jaerieu/Gyeol</code> is strictly excluded (zero private history or core code included).</li></ul><p><strong>Scope Note:</strong> Unmerged <code>gyeol-bench</code> PR #1 (<code>f185df6d</code>) is NOT merged into this release. Independent audit patches (<code>balanced-units.patch</code>, <code>retain-precision.patch</code>) and the N=96 abstention-vs-correction counterexample are published separately in <code>jaerieu/open-research-release</code>.</p>",
+  "keywords": [
+    "Gyeol",
+    "Gyeol-Bench",
+    "Premise Retraction",
+    "Epistemic Verification",
+    "Inspect AI",
+    "SI Units",
+    "Apart Epistemics",
+    "Reproducibility",
+    "Ed25519"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/jaerieu/Gyeol_Public",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/jaerieu/gyeol-bench",
+      "relation": "hasPart",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/jaerieu/open-research-release",
+      "relation": "isReferencedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://gyeol.link/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Mixed-license archive: Apache-2.0 for client/ and benchmarks/gyeol-bench/; frozen historical archive terms for benchmarks/apart-epistemics-2026/; non-retroactive AGPL-3.0-or-later notice preserved strictly for historical tag v0.8.5 (e063668). See LICENSE and PROVENANCE.json."
+}
